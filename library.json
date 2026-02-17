@@ -1,0 +1,18 @@
+{
+  "name": "clash-cymbals-1",
+  "version": "1.0.0",
+  "license": "CC0-1.0",
+  "attribution": "Samples from VCSL (https://github.com/sgossner/VCSL)",
+  "samples": {
+    "crash1_ff2": "cymbal_crash1_ff2.wav",
+    "crash1_ff3": "cymbal_crash1_ff3.wav",
+    "crash1_mf1": "cymbal_crash1_mf1.wav",
+    "crash1_mf2": "cymbal_crash1_mf2.wav",
+    "crash1_mp1": "cymbal_crash1_mp1.wav",
+    "crash1_mp2": "cymbal_crash1_mp2.wav",
+    "crash1_pp1": "cymbal_crash1_pp1.wav",
+    "crash1_pp2": "cymbal_crash1_pp2.wav",
+    "crash1_short1": "cymbal_crash1_short1.wav",
+    "crash1_short2": "cymbal_crash1_short2.wav"
+  }
+}
